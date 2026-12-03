@@ -1,0 +1,6 @@
+{
+  "name": "United WhatsApp Sender Center",
+  "description": "Multi-device SaaS WhatsApp bulk outreach, AI course counseling, smart spreadsheet extraction, and 10-system workspace synchronization portal.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
